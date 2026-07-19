@@ -1,0 +1,81 @@
+investor_id,name,city,capital_aed,product_type,tenor_months,quoted_annual_rate_pct,investment_date
+INV-001,Arnel Mendoza,Sharjah,10200.0,Fixed Note,18,9.31,2024-12-09
+INV-002,Angelo Domingo,Abu Dhabi,14500.0,Profit Share,18,12.41,2024-08-05
+INV-003,Melody Gonzales,Abu Dhabi,14400.0,Profit Share,12,12.08,2024-10-02
+INV-004,Vilma Santos,Abu Dhabi,14200.0,Profit Share,12,11.24,2024-09-01
+INV-005,Renato Gonzales,Abu Dhabi,17200.0,Fixed Note,18,8.78,2026-01-30
+INV-006,Pedro Castillo,Dubai,6100.0,Fixed Note,24,10.37,2026-04-03
+INV-007,Aiza Salazar,Sharjah,7900.0,Profit Share,18,15.77,2026-02-13
+INV-008,Cristina Torres,Dubai,29200.0,Profit Share,6,13.64,2024-08-13
+INV-009,Ramon Domingo,Abu Dhabi,5000.0,Fixed Note,12,8.8,2026-01-20
+INV-010,Fatima Pascual,Dubai,37700.0,Fixed Note,18,10.85,2025-01-15
+INV-011,Melody Gonzales,Dubai,11000.0,Fixed Note,12,10.32,2025-09-13
+INV-012,Danilo Villanueva,Dubai,52500.0,Profit Share,12,11.27,2025-03-06
+INV-013,Danilo Santos,Abu Dhabi,38500.0,Fixed Note,24,10.18,2025-01-16
+INV-014,Precious Ocampo,Sharjah,13000.0,Fixed Note,24,8.94,2024-10-04
+INV-015,Rashid Al Mansoori,Dubai,14000.0,Fixed Note,6,8.25,2026-04-21
+INV-016,Danilo Gonzales,Dubai,49800.0,Profit Share,12,12.29,2025-11-07
+INV-017,Jose Del Rosario,Sharjah,39800.0,Fixed Note,18,9.69,2026-03-30
+INV-018,Ahmed Aquino,Dubai,32200.0,Fixed Note,24,9.05,2025-09-17
+INV-019,Ahmed Reyes,Abu Dhabi,36300.0,Fixed Note,12,9.2,2025-10-11
+INV-020,Noura Ramos,Abu Dhabi,7600.0,Fixed Note,6,10.14,2024-10-27
+INV-021,Maria Gonzales,Abu Dhabi,18800.0,Fixed Note,12,10.69,2025-02-19
+INV-022,Aiza Bautista,Dubai,9500.0,Fixed Note,12,10.68,2026-04-09
+INV-023,Marites Khan,Abu Dhabi,7500.0,Fixed Note,12,9.73,2025-08-16
+INV-024,Carmen Reyes,Sharjah,18300.0,Fixed Note,24,9.89,2025-02-15
+INV-025,Renato Navarro,Dubai,12200.0,Fixed Note,12,9.6,2025-01-24
+INV-026,Danilo Flores,Abu Dhabi,14500.0,Fixed Note,6,9.11,2024-12-08
+INV-027,Fatima Al Mansoori,Dubai,11500.0,Profit Share,6,13.91,2026-01-16
+INV-028,Maria Salazar,Sharjah,6800.0,Profit Share,12,12.18,2024-10-17
+INV-029,Danilo Flores,Dubai,53500.0,Fixed Note,6,10.68,2024-10-04
+INV-030,Marites Castillo,Dubai,18200.0,Profit Share,12,14.9,2026-01-19
+INV-031,Precious Hussain,Dubai,5900.0,Fixed Note,6,8.66,2025-03-21
+INV-032,Maria Gonzales,Sharjah,18500.0,Profit Share,12,14.13,2025-03-08
+INV-033,Juan Santos,Dubai,47300.0,Fixed Note,12,10.44,2024-10-21
+INV-034,Grace Rivera,Dubai,31900.0,Fixed Note,12,8.81,2026-04-21
+INV-035,Marites Ramos,Dubai,11300.0,Fixed Note,24,9.83,2026-01-10
+INV-036,Rashid Torres,Sharjah,11500.0,Fixed Note,24,9.03,2024-11-02
+INV-037,Arnel Salazar,Dubai,8400.0,Fixed Note,12,9.97,2026-05-26
+INV-038,Reynaldo Hussain,Dubai,9700.0,Fixed Note,12,9.77,2025-07-22
+INV-039,Noura Reyes,Dubai,10300.0,Profit Share,18,14.76,2025-11-29
+INV-040,Carmen Villanueva,Abu Dhabi,5800.0,Fixed Note,12,8.93,2025-04-15
+INV-041,Reynaldo Torres,Abu Dhabi,12000.0,Fixed Note,18,9.05,2025-07-28
+INV-042,Aiza Al Falasi,Abu Dhabi,20800.0,Profit Share,18,15.61,2024-11-09
+INV-043,Maria Al Mansoori,Dubai,12200.0,Fixed Note,12,9.39,2026-04-27
+INV-044,Danilo Al Falasi,Dubai,19000.0,Fixed Note,12,10.51,2025-07-05
+INV-045,Charmaine Reyes,Dubai,50800.0,Fixed Note,24,8.63,2025-06-27
+INV-046,Rashid Reyes,Dubai,59000.0,Fixed Note,12,10.88,2025-07-04
+INV-047,Ramon Del Rosario,Dubai,15600.0,Profit Share,18,15.39,2026-04-27
+INV-048,Rashid Ocampo,Dubai,30200.0,Fixed Note,18,10.42,2025-08-03
+INV-049,Eduardo Cruz,Sharjah,14500.0,Fixed Note,12,10.07,2024-10-20
+INV-050,Marites Torres,Sharjah,11600.0,Profit Share,12,15.97,2025-05-01
+INV-051,Roberto Domingo,Dubai,7500.0,Profit Share,12,14.02,2026-04-05
+INV-052,Noel Navarro,Abu Dhabi,17300.0,Profit Share,6,12.14,2025-02-10
+INV-053,Maria Rivera,Abu Dhabi,34900.0,Fixed Note,12,8.15,2024-09-17
+INV-054,Reynaldo Reyes,Sharjah,6700.0,Fixed Note,6,9.18,2024-12-11
+INV-055,Omar Rivera,Dubai,13300.0,Profit Share,24,11.08,2026-04-16
+INV-056,Charmaine Castillo,Dubai,12900.0,Fixed Note,18,8.33,2026-05-30
+INV-057,Melody Flores,Dubai,19400.0,Profit Share,12,10.38,2026-02-18
+INV-058,Vilma Gonzales,Dubai,19600.0,Profit Share,18,13.98,2025-10-22
+INV-059,Jomar Salazar,Dubai,23800.0,Profit Share,18,10.12,2024-09-19
+INV-060,Carmen Cruz,Dubai,61600.0,Fixed Note,18,9.94,2025-08-25
+INV-061,Eduardo Salazar,Dubai,8900.0,Profit Share,12,14.06,2024-08-19
+INV-062,Ramon Del Rosario,Abu Dhabi,8500.0,Profit Share,12,11.05,2026-04-12
+INV-063,Omar Gonzales,Dubai,19400.0,Profit Share,12,11.99,2025-01-10
+INV-064,Juan Al Falasi,Dubai,45100.0,Profit Share,12,10.19,2025-01-17
+INV-065,Noura Domingo,Dubai,5900.0,Profit Share,12,10.67,2024-08-26
+INV-066,Jomar Gonzales,Dubai,20600.0,Fixed Note,12,8.04,2025-06-24
+INV-067,Aiza Ramos,Abu Dhabi,14200.0,Fixed Note,24,9.55,2025-04-28
+INV-068,Reynaldo Aquino,Sharjah,29700.0,Profit Share,24,12.83,2026-06-18
+INV-069,Melody Al Mansoori,Dubai,25300.0,Profit Share,12,10.76,2024-10-19
+INV-070,Noel Hussain,Dubai,16900.0,Fixed Note,12,9.1,2025-04-10
+INV-071,Josephine Rivera,Dubai,23000.0,Fixed Note,12,8.45,2025-02-21
+INV-072,Marites Rivera,Dubai,10300.0,Profit Share,24,13.92,2025-10-29
+INV-073,Ramon Navarro,Dubai,28600.0,Fixed Note,12,8.98,2026-04-27
+INV-074,Maria Rivera,Sharjah,43100.0,Profit Share,18,15.59,2025-02-03
+INV-075,Grace Garcia,Dubai,17500.0,Fixed Note,18,10.7,2025-01-30
+INV-076,Marites Mendoza,Dubai,12300.0,Profit Share,12,13.64,2026-02-16
+INV-077,Rosa Del Rosario,Sharjah,14700.0,Fixed Note,18,10.34,2024-11-27
+INV-078,Rosa Del Rosario,Abu Dhabi,28400.0,Fixed Note,12,9.44,2026-06-19
+INV-079,Ferdinand Gonzales,Abu Dhabi,15800.0,Fixed Note,12,10.6,2025-03-26
+INV-080,Pedro Hussain,Dubai,7000.0,Profit Share,24,13.27,2026-04-21

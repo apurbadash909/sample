@@ -1,0 +1,501 @@
+borrower_id,name,region,household_size,sender_relationship,sender_employer_sector,primary_remittance_channel,months_remittance_history,remittance_consistency_score,avg_monthly_remittance_php
+BOR-0001,Eduardo Salazar,Western Visayas,6,Child,Hospitality,Bank Wire,43,0.9,26175.0
+BOR-0002,Renato Ocampo,Northern Mindanao,2,Sibling,Customer Service,Cebuana Lhuillier,9,0.935,6624.0
+BOR-0003,Maria Garcia,Davao Region,3,Sibling,Marketing/Admin,Al Ansari Exchange,46,0.55,26526.0
+BOR-0004,Vilma Navarro,Central Luzon,4,Parent,Aviation,LBC Express,10,0.764,27161.0
+BOR-0005,Juan Bautista,Central Luzon,5,Parent,Construction,Al Ansari Exchange,6,0.899,8728.0
+BOR-0006,Josephine Del Rosario,Eastern Visayas,2,Sibling,Domestic Work,Cebuana Lhuillier,10,0.758,14563.0
+BOR-0007,Renato Pascual,Western Visayas,4,Spouse,Retail,Western Union,29,0.681,24573.0
+BOR-0008,Carmen Santos,Davao Region,2,Sibling,Healthcare,Cebuana Lhuillier,38,0.845,27693.0
+BOR-0009,Eduardo Castillo,Ilocos Region,5,Parent,Construction,GCash Transfer,26,0.734,10145.0
+BOR-0010,Arnel Castillo,Western Visayas,5,Spouse,Healthcare,Al Ansari Exchange,10,0.661,28164.0
+BOR-0011,Roberto Torres,CALABARZON,4,Spouse,Marketing/Admin,Western Union,15,0.468,5175.0
+BOR-0012,Juan Domingo,Cagayan Valley,3,Sibling,Customer Service,Cebuana Lhuillier,51,0.964,16663.0
+BOR-0013,Charmaine Bautista,Northern Mindanao,2,Spouse,Aviation,Western Union,57,0.856,28552.0
+BOR-0014,Jomar Flores,Northern Mindanao,6,Spouse,Aviation,Al Ansari Exchange,46,0.958,20827.0
+BOR-0015,Ferdinand Navarro,Northern Mindanao,5,Spouse,Marketing/Admin,Al Ansari Exchange,9,0.718,15006.0
+BOR-0016,Noel Bautista,Northern Mindanao,3,Spouse,Hospitality,Western Union,49,0.637,23336.0
+BOR-0017,Ramon Navarro,CALABARZON,4,Spouse,Marketing/Admin,Cebuana Lhuillier,42,0.504,23849.0
+BOR-0018,Arnel Reyes,Central Visayas,5,Child,Hospitality,LBC Express,33,0.361,25860.0
+BOR-0019,Noel Villanueva,Eastern Visayas,5,Spouse,Domestic Work,Al Ansari Exchange,12,0.55,20921.0
+BOR-0020,Danilo Reyes,Central Luzon,4,Sibling,Retail,Western Union,59,0.899,24488.0
+BOR-0021,Precious Del Rosario,CALABARZON,3,Sibling,Construction,Western Union,28,0.674,22397.0
+BOR-0022,Eduardo Pascual,Bicol Region,5,Parent,Healthcare,Al Ansari Exchange,6,0.969,25471.0
+BOR-0023,Melody Navarro,Central Visayas,5,Spouse,Healthcare,Cebuana Lhuillier,15,0.944,24098.0
+BOR-0024,Aiza Salazar,Cagayan Valley,4,Parent,Aviation,Western Union,26,0.887,19063.0
+BOR-0025,Precious Del Rosario,Northern Mindanao,2,Spouse,Construction,LBC Express,7,0.526,10726.0
+BOR-0026,Josephine Pascual,Davao Region,4,Parent,Construction,GCash Transfer,22,0.825,12268.0
+BOR-0027,Juan Mendoza,Central Luzon,5,Sibling,Marketing/Admin,LBC Express,30,0.836,16308.0
+BOR-0028,Marites Rivera,Eastern Visayas,6,Sibling,Healthcare,LBC Express,57,0.791,25283.0
+BOR-0029,Juan Aquino,CALABARZON,4,Sibling,Marketing/Admin,Al Ansari Exchange,8,0.931,26645.0
+BOR-0030,Pedro Domingo,Central Luzon,3,Spouse,Marketing/Admin,Al Ansari Exchange,36,0.973,17749.0
+BOR-0031,Noel Ocampo,Central Luzon,4,Child,Retail,Al Ansari Exchange,55,0.757,24021.0
+BOR-0032,Vilma Villanueva,Ilocos Region,2,Child,Healthcare,Cebuana Lhuillier,49,0.977,31819.0
+BOR-0033,Renato Gonzales,Western Visayas,2,Parent,Healthcare,GCash Transfer,55,0.866,21595.0
+BOR-0034,Jose Ocampo,CALABARZON,5,Parent,Construction,Al Ansari Exchange,13,0.661,21568.0
+BOR-0035,Marites Ocampo,Eastern Visayas,6,Spouse,Retail,Al Ansari Exchange,48,0.537,16539.0
+BOR-0036,Ana Salazar,Western Visayas,6,Spouse,Healthcare,Western Union,58,0.539,33713.0
+BOR-0037,Vilma Ramos,Eastern Visayas,4,Parent,Domestic Work,LBC Express,22,0.625,19634.0
+BOR-0038,Carmen Bautista,Eastern Visayas,2,Spouse,Hospitality,LBC Express,31,0.671,10857.0
+BOR-0039,Arnel Torres,Ilocos Region,6,Spouse,Retail,Cebuana Lhuillier,33,0.83,18969.0
+BOR-0040,Maria Flores,Davao Region,4,Sibling,Hospitality,GCash Transfer,31,0.87,27889.0
+BOR-0041,Ferdinand Aquino,Central Visayas,3,Sibling,Customer Service,Western Union,20,0.679,16913.0
+BOR-0042,Grace Rivera,Northern Mindanao,6,Parent,Hospitality,Cebuana Lhuillier,58,0.98,20686.0
+BOR-0043,Eduardo Salazar,Northern Mindanao,5,Sibling,Healthcare,LBC Express,57,0.912,27658.0
+BOR-0044,Angelo Del Rosario,Bicol Region,5,Sibling,Healthcare,Western Union,25,0.708,15314.0
+BOR-0045,Grace Del Rosario,Western Visayas,3,Spouse,Aviation,GCash Transfer,49,0.517,24224.0
+BOR-0046,Aiza Torres,Cagayan Valley,6,Parent,Hospitality,Al Ansari Exchange,26,0.96,9637.0
+BOR-0047,Melody Domingo,Central Luzon,4,Parent,Domestic Work,Cebuana Lhuillier,48,0.584,12822.0
+BOR-0048,Vilma Ocampo,Eastern Visayas,4,Spouse,Retail,Cebuana Lhuillier,36,0.797,24454.0
+BOR-0049,Jomar Cruz,Davao Region,5,Sibling,Retail,GCash Transfer,30,0.811,20141.0
+BOR-0050,Ana Salazar,Northern Mindanao,5,Parent,Customer Service,LBC Express,11,0.662,16173.0
+BOR-0051,Rosa Domingo,Northern Mindanao,2,Parent,Aviation,Western Union,40,0.886,23781.0
+BOR-0052,Marites Torres,Central Visayas,3,Spouse,Domestic Work,GCash Transfer,21,0.797,15876.0
+BOR-0053,Juan Del Rosario,Bicol Region,3,Spouse,Aviation,Cebuana Lhuillier,16,0.773,20787.0
+BOR-0054,Jomar Villanueva,Central Luzon,6,Sibling,Construction,LBC Express,14,0.781,21941.0
+BOR-0055,Charmaine Torres,Central Luzon,5,Spouse,Marketing/Admin,Cebuana Lhuillier,58,0.889,13636.0
+BOR-0056,Josephine Garcia,Western Visayas,3,Spouse,Retail,Al Ansari Exchange,9,0.666,18242.0
+BOR-0057,Danilo Cruz,CALABARZON,5,Spouse,Customer Service,LBC Express,48,0.763,16126.0
+BOR-0058,Luzviminda Mendoza,Central Visayas,5,Parent,Marketing/Admin,GCash Transfer,52,0.804,8486.0
+BOR-0059,Josephine Ramos,Northern Mindanao,3,Parent,Aviation,Western Union,5,0.802,14349.0
+BOR-0060,Eduardo Mendoza,Davao Region,4,Parent,Aviation,LBC Express,37,0.445,31521.0
+BOR-0061,Elena Ocampo,Cagayan Valley,6,Spouse,Retail,Bank Wire,36,0.822,20308.0
+BOR-0062,Eduardo Rivera,Northern Mindanao,4,Spouse,Hospitality,Cebuana Lhuillier,24,0.182,10058.0
+BOR-0063,Aiza Aquino,Bicol Region,2,Sibling,Domestic Work,GCash Transfer,41,0.782,7882.0
+BOR-0064,Arnel Domingo,Cagayan Valley,5,Parent,Healthcare,Western Union,26,0.455,22525.0
+BOR-0065,Roberto Cruz,Central Luzon,4,Parent,Marketing/Admin,Bank Wire,28,0.822,27367.0
+BOR-0066,Eduardo Aquino,Bicol Region,4,Child,Healthcare,Al Ansari Exchange,28,0.843,21943.0
+BOR-0067,Elena Navarro,Cagayan Valley,5,Sibling,Healthcare,LBC Express,48,0.85,33595.0
+BOR-0068,Vilma Torres,Bicol Region,6,Spouse,Healthcare,Western Union,39,0.678,26145.0
+BOR-0069,Luzviminda Bautista,Western Visayas,3,Parent,Customer Service,Cebuana Lhuillier,25,0.918,20828.0
+BOR-0070,Pedro Garcia,Central Luzon,4,Parent,Retail,GCash Transfer,55,0.829,9986.0
+BOR-0071,Grace Garcia,Northern Mindanao,2,Spouse,Marketing/Admin,Cebuana Lhuillier,48,0.528,23625.0
+BOR-0072,Rosa Ramos,Central Visayas,5,Sibling,Domestic Work,LBC Express,56,0.735,14391.0
+BOR-0073,Cristina Torres,Central Luzon,4,Parent,Construction,Western Union,44,0.634,23179.0
+BOR-0074,Josephine Garcia,Central Visayas,3,Sibling,Hospitality,LBC Express,25,0.769,13115.0
+BOR-0075,Jomar Aquino,Davao Region,5,Sibling,Hospitality,LBC Express,47,0.481,19062.0
+BOR-0076,Melody Reyes,Central Luzon,4,Parent,Construction,Al Ansari Exchange,22,0.85,20112.0
+BOR-0077,Noel Torres,Bicol Region,4,Sibling,Marketing/Admin,LBC Express,19,0.648,17076.0
+BOR-0078,Jose Del Rosario,Ilocos Region,4,Parent,Retail,GCash Transfer,29,0.44,20427.0
+BOR-0079,Pedro Bautista,CALABARZON,3,Sibling,Marketing/Admin,Cebuana Lhuillier,58,0.696,16402.0
+BOR-0080,Renato Ocampo,Davao Region,2,Spouse,Hospitality,Cebuana Lhuillier,35,0.819,14106.0
+BOR-0081,Josephine Ocampo,Cagayan Valley,6,Parent,Hospitality,Western Union,25,0.541,27633.0
+BOR-0082,Ana Santos,Central Luzon,2,Parent,Aviation,LBC Express,29,0.876,27938.0
+BOR-0083,Maria Villanueva,Central Visayas,3,Spouse,Hospitality,Al Ansari Exchange,20,0.958,13435.0
+BOR-0084,Ferdinand Santos,Eastern Visayas,5,Parent,Hospitality,Western Union,40,0.813,21411.0
+BOR-0085,Grace Garcia,Davao Region,2,Sibling,Domestic Work,Western Union,23,0.76,12190.0
+BOR-0086,Danilo Salazar,Northern Mindanao,5,Parent,Marketing/Admin,Al Ansari Exchange,35,0.79,10892.0
+BOR-0087,Precious Rivera,Western Visayas,5,Spouse,Customer Service,Al Ansari Exchange,24,0.827,24203.0
+BOR-0088,Pedro Ocampo,Bicol Region,5,Spouse,Hospitality,Cebuana Lhuillier,21,0.494,7775.0
+BOR-0089,Aiza Torres,Northern Mindanao,3,Spouse,Aviation,Western Union,58,0.486,27095.0
+BOR-0090,Noel Villanueva,Eastern Visayas,2,Spouse,Aviation,Western Union,23,0.54,18956.0
+BOR-0091,Carmen Navarro,Central Luzon,6,Sibling,Aviation,Al Ansari Exchange,7,0.59,19240.0
+BOR-0092,Josephine Navarro,Eastern Visayas,3,Parent,Marketing/Admin,LBC Express,25,0.697,20459.0
+BOR-0093,Ferdinand Cruz,Eastern Visayas,6,Spouse,Healthcare,Western Union,33,0.865,27933.0
+BOR-0094,Precious Cruz,Bicol Region,2,Parent,Marketing/Admin,Western Union,9,0.679,13042.0
+BOR-0095,Eduardo Ramos,Eastern Visayas,2,Spouse,Construction,LBC Express,21,0.782,22306.0
+BOR-0096,Reynaldo Domingo,Ilocos Region,5,Spouse,Aviation,Al Ansari Exchange,13,0.639,21482.0
+BOR-0097,Marites Domingo,Ilocos Region,6,Child,Retail,GCash Transfer,32,0.923,10464.0
+BOR-0098,Ana Cruz,Davao Region,6,Parent,Aviation,Al Ansari Exchange,44,0.497,19528.0
+BOR-0099,Renato Castillo,Davao Region,5,Sibling,Customer Service,Western Union,58,0.658,26288.0
+BOR-0100,Ferdinand Bautista,Central Visayas,3,Parent,Customer Service,Al Ansari Exchange,25,0.494,28060.0
+BOR-0101,Elena Del Rosario,Eastern Visayas,6,Parent,Retail,LBC Express,52,0.784,22304.0
+BOR-0102,Charmaine Rivera,Central Visayas,5,Sibling,Aviation,Western Union,16,0.794,12487.0
+BOR-0103,Marites Villanueva,Eastern Visayas,2,Sibling,Customer Service,GCash Transfer,47,0.76,20944.0
+BOR-0104,Rosa Reyes,Western Visayas,2,Child,Healthcare,Western Union,35,0.866,30037.0
+BOR-0105,Ferdinand Castillo,Northern Mindanao,6,Sibling,Aviation,Cebuana Lhuillier,46,0.247,25707.0
+BOR-0106,Ana Ramos,Northern Mindanao,3,Sibling,Retail,Al Ansari Exchange,46,0.315,22710.0
+BOR-0107,Eduardo Navarro,Northern Mindanao,5,Sibling,Construction,Al Ansari Exchange,33,0.706,20180.0
+BOR-0108,Melody Torres,Davao Region,2,Spouse,Retail,Western Union,18,0.674,17566.0
+BOR-0109,Angelo Domingo,Central Luzon,3,Child,Marketing/Admin,LBC Express,33,0.956,14350.0
+BOR-0110,Precious Garcia,Northern Mindanao,3,Parent,Aviation,Western Union,50,0.602,7604.0
+BOR-0111,Precious Bautista,Ilocos Region,3,Parent,Aviation,Bank Wire,58,0.438,23044.0
+BOR-0112,Ferdinand Torres,Northern Mindanao,5,Child,Domestic Work,Cebuana Lhuillier,55,0.885,17205.0
+BOR-0113,Renato Santos,CALABARZON,6,Sibling,Aviation,Bank Wire,14,0.685,24547.0
+BOR-0114,Noel Garcia,Central Luzon,6,Sibling,Domestic Work,Western Union,37,0.635,8977.0
+BOR-0115,Jose Del Rosario,CALABARZON,5,Spouse,Customer Service,Cebuana Lhuillier,9,0.39,21870.0
+BOR-0116,Precious Cruz,CALABARZON,3,Child,Customer Service,LBC Express,41,0.932,30327.0
+BOR-0117,Jose Cruz,Western Visayas,6,Child,Healthcare,LBC Express,59,0.499,24012.0
+BOR-0118,Marites Cruz,Central Visayas,4,Spouse,Construction,Bank Wire,6,0.493,17630.0
+BOR-0119,Jomar Reyes,Ilocos Region,4,Spouse,Hospitality,Cebuana Lhuillier,40,0.941,19854.0
+BOR-0120,Reynaldo Domingo,Central Visayas,5,Spouse,Healthcare,GCash Transfer,56,0.637,39252.0
+BOR-0121,Jomar Rivera,Central Luzon,5,Sibling,Domestic Work,Cebuana Lhuillier,51,0.843,10672.0
+BOR-0122,Melody Santos,Davao Region,6,Parent,Domestic Work,Al Ansari Exchange,25,0.338,17297.0
+BOR-0123,Grace Pascual,Davao Region,4,Sibling,Healthcare,Cebuana Lhuillier,9,0.845,17163.0
+BOR-0124,Grace Gonzales,Central Luzon,5,Parent,Domestic Work,LBC Express,55,0.836,13246.0
+BOR-0125,Reynaldo Salazar,Eastern Visayas,5,Sibling,Retail,GCash Transfer,55,0.784,17702.0
+BOR-0126,Ramon Torres,CALABARZON,3,Parent,Healthcare,GCash Transfer,36,0.637,33909.0
+BOR-0127,Maria Garcia,Western Visayas,3,Sibling,Construction,Al Ansari Exchange,58,0.605,28806.0
+BOR-0128,Elena Villanueva,Northern Mindanao,5,Spouse,Construction,Al Ansari Exchange,4,0.449,20689.0
+BOR-0129,Marites Domingo,CALABARZON,2,Parent,Retail,Al Ansari Exchange,38,0.769,15740.0
+BOR-0130,Reynaldo Gonzales,Davao Region,3,Sibling,Construction,LBC Express,6,0.848,32956.0
+BOR-0131,Maria Villanueva,CALABARZON,5,Sibling,Customer Service,Al Ansari Exchange,56,0.758,15435.0
+BOR-0132,Jomar Ocampo,CALABARZON,6,Sibling,Construction,Cebuana Lhuillier,42,0.875,14573.0
+BOR-0133,Marites Gonzales,Western Visayas,4,Spouse,Domestic Work,LBC Express,55,0.647,6615.0
+BOR-0134,Reynaldo Domingo,CALABARZON,3,Parent,Domestic Work,GCash Transfer,35,0.782,23739.0
+BOR-0135,Marites Flores,Northern Mindanao,4,Spouse,Healthcare,Al Ansari Exchange,8,0.923,30952.0
+BOR-0136,Angelo Del Rosario,Bicol Region,5,Spouse,Customer Service,LBC Express,5,0.594,32507.0
+BOR-0137,Marites Ramos,Davao Region,4,Child,Healthcare,Al Ansari Exchange,22,0.504,12562.0
+BOR-0138,Pedro Villanueva,Western Visayas,2,Child,Construction,GCash Transfer,45,0.854,26749.0
+BOR-0139,Antonio Mendoza,Bicol Region,4,Sibling,Aviation,Al Ansari Exchange,12,0.841,21184.0
+BOR-0140,Vilma Pascual,Central Luzon,4,Sibling,Marketing/Admin,Al Ansari Exchange,51,0.873,22837.0
+BOR-0141,Luzviminda Salazar,Cagayan Valley,5,Child,Customer Service,Al Ansari Exchange,17,0.919,8113.0
+BOR-0142,Renato Ramos,Ilocos Region,6,Sibling,Marketing/Admin,GCash Transfer,31,0.471,26808.0
+BOR-0143,Aiza Torres,Ilocos Region,6,Spouse,Aviation,Al Ansari Exchange,15,0.753,26127.0
+BOR-0144,Vilma Flores,Central Luzon,5,Spouse,Domestic Work,LBC Express,30,0.661,15990.0
+BOR-0145,Antonio Cruz,Cagayan Valley,3,Parent,Aviation,Cebuana Lhuillier,29,0.666,25151.0
+BOR-0146,Noel Garcia,Eastern Visayas,4,Sibling,Construction,Cebuana Lhuillier,4,0.824,13407.0
+BOR-0147,Charmaine Reyes,Western Visayas,2,Spouse,Domestic Work,Al Ansari Exchange,35,0.907,13071.0
+BOR-0148,Roberto Ramos,Ilocos Region,6,Parent,Retail,Al Ansari Exchange,48,0.222,15219.0
+BOR-0149,Ferdinand Bautista,Eastern Visayas,6,Child,Marketing/Admin,Western Union,56,0.812,6884.0
+BOR-0150,Juan Torres,Western Visayas,6,Spouse,Aviation,Al Ansari Exchange,22,0.895,26646.0
+BOR-0151,Luzviminda Pascual,Eastern Visayas,3,Parent,Domestic Work,Cebuana Lhuillier,53,0.803,22635.0
+BOR-0152,Ferdinand Ocampo,Ilocos Region,3,Sibling,Customer Service,Western Union,53,0.743,13792.0
+BOR-0153,Antonio Aquino,Cagayan Valley,6,Child,Healthcare,Western Union,59,0.953,26116.0
+BOR-0154,Ferdinand Rivera,Ilocos Region,4,Spouse,Aviation,Al Ansari Exchange,24,0.747,18868.0
+BOR-0155,Ferdinand Castillo,Central Luzon,5,Sibling,Retail,LBC Express,51,0.381,19970.0
+BOR-0156,Jose Bautista,Davao Region,4,Spouse,Retail,Al Ansari Exchange,35,0.435,14235.0
+BOR-0157,Noel Torres,Central Visayas,4,Sibling,Aviation,Cebuana Lhuillier,7,0.82,14604.0
+BOR-0158,Marites Castillo,CALABARZON,5,Spouse,Customer Service,Al Ansari Exchange,19,0.735,24312.0
+BOR-0159,Jose Mendoza,CALABARZON,6,Parent,Hospitality,Bank Wire,41,0.614,17617.0
+BOR-0160,Grace Cruz,Northern Mindanao,3,Parent,Construction,Cebuana Lhuillier,12,0.853,30133.0
+BOR-0161,Marites Ramos,Cagayan Valley,6,Spouse,Healthcare,Al Ansari Exchange,28,0.493,23761.0
+BOR-0162,Pedro Mendoza,Davao Region,3,Sibling,Customer Service,Al Ansari Exchange,47,0.586,12444.0
+BOR-0163,Aiza Garcia,Central Luzon,4,Spouse,Hospitality,Western Union,12,0.744,25362.0
+BOR-0164,Melody Aquino,Central Luzon,6,Spouse,Healthcare,Al Ansari Exchange,31,0.71,28320.0
+BOR-0165,Reynaldo Reyes,Central Luzon,6,Spouse,Retail,Al Ansari Exchange,16,0.879,22361.0
+BOR-0166,Reynaldo Torres,Eastern Visayas,6,Child,Customer Service,GCash Transfer,34,0.417,25144.0
+BOR-0167,Jomar Navarro,Bicol Region,3,Sibling,Retail,LBC Express,17,0.758,14083.0
+BOR-0168,Antonio Garcia,Central Visayas,6,Sibling,Aviation,Al Ansari Exchange,58,0.824,19822.0
+BOR-0169,Jose Aquino,Bicol Region,6,Spouse,Marketing/Admin,LBC Express,8,0.712,16971.0
+BOR-0170,Reynaldo Ramos,Western Visayas,6,Parent,Healthcare,Al Ansari Exchange,57,0.354,13332.0
+BOR-0171,Rosa Torres,Central Visayas,2,Spouse,Marketing/Admin,Bank Wire,48,0.82,16418.0
+BOR-0172,Marites Rivera,Western Visayas,5,Parent,Retail,Al Ansari Exchange,51,0.712,26018.0
+BOR-0173,Ana Torres,Northern Mindanao,6,Sibling,Customer Service,Cebuana Lhuillier,51,0.608,19424.0
+BOR-0174,Eduardo Ocampo,Northern Mindanao,5,Child,Hospitality,Cebuana Lhuillier,14,0.667,9924.0
+BOR-0175,Vilma Rivera,Davao Region,3,Parent,Retail,Al Ansari Exchange,56,0.477,8665.0
+BOR-0176,Angelo Gonzales,Central Luzon,5,Parent,Customer Service,Al Ansari Exchange,37,0.873,27989.0
+BOR-0177,Aiza Del Rosario,Northern Mindanao,2,Sibling,Retail,Western Union,57,0.7,17458.0
+BOR-0178,Pedro Santos,Central Visayas,4,Parent,Hospitality,GCash Transfer,53,0.696,14116.0
+BOR-0179,Grace Cruz,Cagayan Valley,5,Spouse,Retail,LBC Express,36,0.497,16356.0
+BOR-0180,Elena Aquino,CALABARZON,4,Parent,Marketing/Admin,Cebuana Lhuillier,24,0.859,9136.0
+BOR-0181,Danilo Ocampo,Cagayan Valley,5,Spouse,Customer Service,Cebuana Lhuillier,10,0.43,26539.0
+BOR-0182,Maria Ocampo,Central Visayas,3,Spouse,Healthcare,GCash Transfer,9,0.904,20334.0
+BOR-0183,Ferdinand Pascual,Central Luzon,5,Spouse,Marketing/Admin,Western Union,25,0.778,26204.0
+BOR-0184,Grace Garcia,Davao Region,5,Parent,Marketing/Admin,LBC Express,49,0.799,18310.0
+BOR-0185,Josephine Reyes,Central Luzon,5,Parent,Healthcare,Cebuana Lhuillier,32,0.582,34550.0
+BOR-0186,Carmen Santos,Central Luzon,3,Spouse,Aviation,Al Ansari Exchange,30,0.592,22471.0
+BOR-0187,Roberto Ramos,Central Visayas,3,Parent,Domestic Work,GCash Transfer,17,0.625,20807.0
+BOR-0188,Danilo Aquino,Bicol Region,3,Sibling,Retail,Al Ansari Exchange,35,0.643,22315.0
+BOR-0189,Angelo Domingo,Ilocos Region,4,Sibling,Domestic Work,Al Ansari Exchange,39,0.655,19566.0
+BOR-0190,Arnel Cruz,Bicol Region,4,Parent,Aviation,GCash Transfer,59,0.888,23101.0
+BOR-0191,Arnel Bautista,Davao Region,3,Spouse,Marketing/Admin,Western Union,44,0.439,16603.0
+BOR-0192,Antonio Mendoza,Davao Region,4,Sibling,Aviation,Al Ansari Exchange,38,0.921,33916.0
+BOR-0193,Maria Flores,Davao Region,3,Spouse,Marketing/Admin,Al Ansari Exchange,54,0.645,12558.0
+BOR-0194,Pedro Villanueva,Bicol Region,3,Spouse,Marketing/Admin,LBC Express,27,0.438,18026.0
+BOR-0195,Charmaine Rivera,Cagayan Valley,5,Sibling,Hospitality,GCash Transfer,56,0.486,18089.0
+BOR-0196,Carmen Mendoza,Western Visayas,6,Parent,Construction,Al Ansari Exchange,24,0.558,20415.0
+BOR-0197,Luzviminda Ramos,Bicol Region,3,Child,Customer Service,Al Ansari Exchange,11,0.506,15423.0
+BOR-0198,Cristina Salazar,Central Visayas,6,Parent,Retail,Western Union,27,0.773,19888.0
+BOR-0199,Marites Reyes,Bicol Region,4,Child,Hospitality,Bank Wire,11,0.987,16987.0
+BOR-0200,Arnel Rivera,Cagayan Valley,2,Spouse,Hospitality,Al Ansari Exchange,10,0.678,8508.0
+BOR-0201,Ramon Mendoza,Bicol Region,3,Spouse,Retail,Bank Wire,53,0.73,18057.0
+BOR-0202,Noel Mendoza,Cagayan Valley,2,Spouse,Retail,GCash Transfer,48,0.771,11397.0
+BOR-0203,Luzviminda Rivera,Central Luzon,2,Spouse,Healthcare,Western Union,16,0.696,9872.0
+BOR-0204,Charmaine Mendoza,Davao Region,3,Sibling,Healthcare,GCash Transfer,50,0.69,24468.0
+BOR-0205,Rosa Ramos,Central Luzon,4,Spouse,Healthcare,Cebuana Lhuillier,7,0.677,27205.0
+BOR-0206,Precious Garcia,Ilocos Region,5,Parent,Retail,LBC Express,19,0.754,21160.0
+BOR-0207,Josephine Del Rosario,Northern Mindanao,2,Sibling,Hospitality,Western Union,43,0.679,21403.0
+BOR-0208,Juan Castillo,Cagayan Valley,6,Sibling,Retail,GCash Transfer,21,0.921,6404.0
+BOR-0209,Aiza Ocampo,Ilocos Region,3,Parent,Domestic Work,Cebuana Lhuillier,44,0.627,8851.0
+BOR-0210,Josephine Gonzales,Northern Mindanao,2,Parent,Domestic Work,Cebuana Lhuillier,52,0.721,26857.0
+BOR-0211,Jose Aquino,Ilocos Region,5,Sibling,Customer Service,Bank Wire,7,0.618,11717.0
+BOR-0212,Antonio Flores,Northern Mindanao,5,Child,Retail,Western Union,5,0.815,21665.0
+BOR-0213,Eduardo Santos,Northern Mindanao,5,Sibling,Customer Service,GCash Transfer,56,0.833,13878.0
+BOR-0214,Maria Ramos,Central Luzon,2,Sibling,Aviation,GCash Transfer,33,0.988,21250.0
+BOR-0215,Melody Santos,Northern Mindanao,2,Sibling,Marketing/Admin,Al Ansari Exchange,32,0.412,14200.0
+BOR-0216,Reynaldo Reyes,Ilocos Region,3,Spouse,Aviation,Al Ansari Exchange,29,0.595,24575.0
+BOR-0217,Luzviminda Ramos,Western Visayas,4,Parent,Retail,Western Union,28,0.305,18821.0
+BOR-0218,Luzviminda Reyes,Western Visayas,6,Spouse,Domestic Work,GCash Transfer,42,0.625,13779.0
+BOR-0219,Aiza Garcia,Central Luzon,3,Child,Healthcare,Western Union,36,0.335,15209.0
+BOR-0220,Reynaldo Del Rosario,Cagayan Valley,2,Sibling,Retail,Cebuana Lhuillier,13,0.491,19607.0
+BOR-0221,Josephine Torres,Central Visayas,6,Parent,Healthcare,Al Ansari Exchange,39,0.793,13941.0
+BOR-0222,Eduardo Salazar,Central Luzon,2,Parent,Marketing/Admin,Western Union,41,0.577,20565.0
+BOR-0223,Arnel Rivera,Northern Mindanao,2,Spouse,Aviation,LBC Express,10,0.628,38823.0
+BOR-0224,Carmen Castillo,Ilocos Region,4,Sibling,Hospitality,Al Ansari Exchange,25,0.344,26101.0
+BOR-0225,Angelo Salazar,Northern Mindanao,4,Spouse,Aviation,GCash Transfer,48,0.908,25657.0
+BOR-0226,Melody Domingo,Bicol Region,5,Spouse,Hospitality,Al Ansari Exchange,38,0.637,17486.0
+BOR-0227,Rosa Torres,Eastern Visayas,6,Spouse,Customer Service,GCash Transfer,11,0.621,6367.0
+BOR-0228,Jomar Gonzales,CALABARZON,6,Spouse,Hospitality,Al Ansari Exchange,6,0.781,10066.0
+BOR-0229,Grace Cruz,CALABARZON,3,Parent,Domestic Work,Bank Wire,36,0.433,23127.0
+BOR-0230,Rosa Del Rosario,Central Visayas,6,Parent,Customer Service,LBC Express,29,0.357,13261.0
+BOR-0231,Ferdinand Villanueva,Central Luzon,5,Spouse,Customer Service,Al Ansari Exchange,57,0.836,13804.0
+BOR-0232,Charmaine Santos,Eastern Visayas,2,Spouse,Domestic Work,Al Ansari Exchange,33,0.721,15305.0
+BOR-0233,Aiza Garcia,Western Visayas,6,Spouse,Marketing/Admin,Al Ansari Exchange,56,0.747,11628.0
+BOR-0234,Arnel Salazar,Northern Mindanao,2,Parent,Aviation,LBC Express,16,0.872,12235.0
+BOR-0235,Roberto Torres,Central Luzon,4,Spouse,Healthcare,GCash Transfer,29,0.982,23006.0
+BOR-0236,Carmen Bautista,Northern Mindanao,5,Child,Customer Service,Western Union,11,0.91,12651.0
+BOR-0237,Renato Bautista,Davao Region,3,Spouse,Customer Service,Western Union,36,0.895,13554.0
+BOR-0238,Ferdinand Villanueva,Central Luzon,3,Spouse,Construction,LBC Express,14,0.963,13313.0
+BOR-0239,Precious Navarro,Bicol Region,4,Parent,Customer Service,LBC Express,31,0.831,21134.0
+BOR-0240,Josephine Pascual,Davao Region,6,Parent,Marketing/Admin,Cebuana Lhuillier,23,0.868,16607.0
+BOR-0241,Danilo Ramos,Central Visayas,3,Spouse,Aviation,Western Union,14,0.758,19468.0
+BOR-0242,Rosa Ocampo,CALABARZON,5,Spouse,Aviation,Cebuana Lhuillier,9,0.857,24819.0
+BOR-0243,Marites Santos,Western Visayas,4,Sibling,Customer Service,Bank Wire,32,0.803,17148.0
+BOR-0244,Ramon Villanueva,Davao Region,2,Spouse,Construction,Western Union,57,0.492,16330.0
+BOR-0245,Luzviminda Navarro,Davao Region,5,Parent,Aviation,Al Ansari Exchange,15,0.576,23946.0
+BOR-0246,Renato Gonzales,Western Visayas,6,Parent,Construction,Al Ansari Exchange,26,0.594,22009.0
+BOR-0247,Juan Ramos,Northern Mindanao,4,Spouse,Retail,LBC Express,16,0.537,17118.0
+BOR-0248,Jomar Castillo,Central Luzon,2,Parent,Construction,Western Union,49,0.77,18484.0
+BOR-0249,Ferdinand Ramos,Northern Mindanao,2,Sibling,Construction,GCash Transfer,27,0.826,13309.0
+BOR-0250,Marites Castillo,Western Visayas,4,Sibling,Healthcare,LBC Express,58,0.585,16687.0
+BOR-0251,Pedro Mendoza,Central Visayas,4,Spouse,Marketing/Admin,LBC Express,17,0.638,22615.0
+BOR-0252,Carmen Del Rosario,Central Luzon,4,Spouse,Healthcare,Cebuana Lhuillier,8,0.943,26871.0
+BOR-0253,Noel Mendoza,Central Visayas,3,Spouse,Hospitality,Al Ansari Exchange,36,0.552,20732.0
+BOR-0254,Angelo Rivera,Bicol Region,4,Parent,Marketing/Admin,GCash Transfer,40,0.77,19685.0
+BOR-0255,Eduardo Ramos,Davao Region,3,Child,Retail,Al Ansari Exchange,59,0.541,18277.0
+BOR-0256,Maria Santos,Central Visayas,5,Spouse,Domestic Work,LBC Express,52,0.637,19961.0
+BOR-0257,Carmen Ocampo,Davao Region,5,Spouse,Customer Service,GCash Transfer,53,0.65,23611.0
+BOR-0258,Jomar Mendoza,Central Visayas,5,Sibling,Domestic Work,Cebuana Lhuillier,39,0.807,21121.0
+BOR-0259,Renato Mendoza,Central Visayas,2,Spouse,Healthcare,GCash Transfer,24,0.641,22614.0
+BOR-0260,Arnel Castillo,CALABARZON,6,Parent,Customer Service,Western Union,28,0.635,26322.0
+BOR-0261,Grace Gonzales,Northern Mindanao,2,Child,Healthcare,GCash Transfer,11,0.873,25182.0
+BOR-0262,Ferdinand Garcia,Central Visayas,6,Spouse,Retail,LBC Express,28,0.738,21794.0
+BOR-0263,Luzviminda Del Rosario,Ilocos Region,2,Spouse,Marketing/Admin,LBC Express,24,0.653,19693.0
+BOR-0264,Angelo Gonzales,Cagayan Valley,4,Spouse,Marketing/Admin,Al Ansari Exchange,6,0.75,19482.0
+BOR-0265,Renato Ramos,Cagayan Valley,2,Sibling,Construction,Al Ansari Exchange,15,0.864,13585.0
+BOR-0266,Elena Ramos,CALABARZON,2,Spouse,Aviation,LBC Express,33,0.671,25539.0
+BOR-0267,Noel Bautista,Central Luzon,5,Spouse,Retail,Al Ansari Exchange,24,0.782,35072.0
+BOR-0268,Renato Ramos,Bicol Region,5,Spouse,Domestic Work,Cebuana Lhuillier,59,0.902,14176.0
+BOR-0269,Noel Pascual,Davao Region,2,Spouse,Healthcare,GCash Transfer,30,0.733,23954.0
+BOR-0270,Reynaldo Rivera,CALABARZON,6,Parent,Domestic Work,GCash Transfer,57,0.855,13790.0
+BOR-0271,Pedro Castillo,Ilocos Region,3,Spouse,Customer Service,Al Ansari Exchange,40,0.815,15072.0
+BOR-0272,Juan Garcia,Western Visayas,3,Parent,Marketing/Admin,GCash Transfer,6,0.964,27267.0
+BOR-0273,Jose Del Rosario,Central Visayas,3,Parent,Hospitality,Al Ansari Exchange,15,0.565,13962.0
+BOR-0274,Cristina Gonzales,Cagayan Valley,4,Sibling,Customer Service,Western Union,43,0.834,15156.0
+BOR-0275,Pedro Torres,Central Luzon,2,Spouse,Aviation,GCash Transfer,34,0.928,9746.0
+BOR-0276,Precious Navarro,Central Luzon,4,Sibling,Marketing/Admin,Al Ansari Exchange,20,0.708,13454.0
+BOR-0277,Vilma Reyes,Central Luzon,3,Parent,Domestic Work,Al Ansari Exchange,33,0.764,6975.0
+BOR-0278,Marites Santos,Northern Mindanao,2,Spouse,Hospitality,Al Ansari Exchange,54,0.887,21791.0
+BOR-0279,Charmaine Cruz,Western Visayas,3,Sibling,Construction,LBC Express,25,0.718,34798.0
+BOR-0280,Charmaine Bautista,Western Visayas,5,Sibling,Aviation,GCash Transfer,6,0.622,18170.0
+BOR-0281,Maria Domingo,Ilocos Region,5,Spouse,Marketing/Admin,Al Ansari Exchange,21,0.764,7999.0
+BOR-0282,Ferdinand Ramos,Central Luzon,3,Sibling,Customer Service,Al Ansari Exchange,56,0.8,23400.0
+BOR-0283,Eduardo Garcia,Davao Region,3,Parent,Hospitality,LBC Express,46,0.601,13638.0
+BOR-0284,Precious Ramos,Central Luzon,5,Parent,Hospitality,Al Ansari Exchange,50,0.633,25796.0
+BOR-0285,Elena Flores,Central Luzon,5,Sibling,Domestic Work,Cebuana Lhuillier,55,0.871,14677.0
+BOR-0286,Maria Torres,Cagayan Valley,6,Parent,Retail,GCash Transfer,10,0.9,14209.0
+BOR-0287,Danilo Cruz,Central Visayas,6,Sibling,Hospitality,Cebuana Lhuillier,19,0.847,16932.0
+BOR-0288,Ana Del Rosario,CALABARZON,6,Spouse,Customer Service,GCash Transfer,7,0.513,22547.0
+BOR-0289,Marites Cruz,CALABARZON,6,Sibling,Retail,LBC Express,4,0.908,16635.0
+BOR-0290,Aiza Pascual,Central Luzon,4,Parent,Hospitality,GCash Transfer,50,0.777,15020.0
+BOR-0291,Jose Ocampo,Eastern Visayas,3,Spouse,Hospitality,Al Ansari Exchange,56,0.842,16807.0
+BOR-0292,Angelo Gonzales,Ilocos Region,3,Parent,Domestic Work,Al Ansari Exchange,12,0.63,9332.0
+BOR-0293,Juan Navarro,Cagayan Valley,3,Spouse,Customer Service,Cebuana Lhuillier,44,0.847,20382.0
+BOR-0294,Ramon Cruz,Bicol Region,5,Spouse,Aviation,Al Ansari Exchange,33,0.693,8372.0
+BOR-0295,Noel Reyes,CALABARZON,5,Spouse,Domestic Work,GCash Transfer,7,0.662,13802.0
+BOR-0296,Ana Rivera,CALABARZON,6,Spouse,Construction,Cebuana Lhuillier,55,0.34,22556.0
+BOR-0297,Roberto Villanueva,Eastern Visayas,2,Spouse,Marketing/Admin,Bank Wire,52,0.671,19818.0
+BOR-0298,Precious Aquino,Central Luzon,4,Spouse,Domestic Work,Western Union,35,0.831,19388.0
+BOR-0299,Cristina Santos,Ilocos Region,3,Child,Construction,LBC Express,43,0.862,17610.0
+BOR-0300,Josephine Garcia,Western Visayas,6,Child,Domestic Work,Cebuana Lhuillier,26,0.548,22517.0
+BOR-0301,Charmaine Mendoza,Bicol Region,3,Child,Hospitality,Al Ansari Exchange,48,0.811,23548.0
+BOR-0302,Ana Domingo,Eastern Visayas,2,Spouse,Construction,LBC Express,28,0.782,20677.0
+BOR-0303,Elena Garcia,Western Visayas,4,Sibling,Retail,Cebuana Lhuillier,59,0.695,23565.0
+BOR-0304,Melody Pascual,Eastern Visayas,6,Parent,Marketing/Admin,Bank Wire,7,0.804,22503.0
+BOR-0305,Noel Del Rosario,CALABARZON,6,Spouse,Customer Service,Cebuana Lhuillier,13,0.642,15363.0
+BOR-0306,Arnel Cruz,Central Visayas,2,Spouse,Aviation,Al Ansari Exchange,58,0.95,11427.0
+BOR-0307,Danilo Garcia,Bicol Region,3,Child,Retail,Western Union,20,0.691,20522.0
+BOR-0308,Angelo Ocampo,CALABARZON,2,Spouse,Hospitality,LBC Express,21,0.791,21277.0
+BOR-0309,Carmen Ramos,Bicol Region,3,Parent,Domestic Work,Al Ansari Exchange,48,0.834,22089.0
+BOR-0310,Arnel Aquino,Central Visayas,4,Sibling,Marketing/Admin,Western Union,14,0.842,12382.0
+BOR-0311,Grace Ramos,Davao Region,3,Spouse,Hospitality,Western Union,32,0.348,12561.0
+BOR-0312,Roberto Ocampo,Davao Region,2,Spouse,Marketing/Admin,Al Ansari Exchange,20,0.916,20759.0
+BOR-0313,Roberto Del Rosario,Central Visayas,4,Sibling,Customer Service,LBC Express,15,0.719,17573.0
+BOR-0314,Antonio Castillo,Ilocos Region,2,Parent,Construction,Al Ansari Exchange,58,0.405,6685.0
+BOR-0315,Jomar Mendoza,Ilocos Region,3,Spouse,Aviation,LBC Express,15,0.804,23288.0
+BOR-0316,Elena Castillo,Davao Region,2,Sibling,Aviation,Al Ansari Exchange,9,0.894,7918.0
+BOR-0317,Reynaldo Ocampo,Northern Mindanao,2,Sibling,Hospitality,Cebuana Lhuillier,41,0.677,12328.0
+BOR-0318,Danilo Del Rosario,Northern Mindanao,4,Parent,Hospitality,Al Ansari Exchange,52,0.736,26110.0
+BOR-0319,Ramon Flores,Cagayan Valley,6,Parent,Customer Service,GCash Transfer,11,0.759,28949.0
+BOR-0320,Vilma Flores,Northern Mindanao,5,Spouse,Marketing/Admin,Al Ansari Exchange,43,0.328,10706.0
+BOR-0321,Danilo Cruz,Bicol Region,2,Spouse,Hospitality,LBC Express,34,0.568,16024.0
+BOR-0322,Arnel Castillo,Central Visayas,2,Parent,Customer Service,Western Union,50,0.68,18256.0
+BOR-0323,Aiza Aquino,Davao Region,3,Spouse,Healthcare,Al Ansari Exchange,11,0.542,37294.0
+BOR-0324,Grace Torres,Cagayan Valley,5,Child,Customer Service,Western Union,58,0.954,15043.0
+BOR-0325,Jomar Domingo,Cagayan Valley,5,Sibling,Retail,GCash Transfer,38,0.882,15139.0
+BOR-0326,Ana Navarro,Ilocos Region,6,Spouse,Hospitality,GCash Transfer,51,0.769,27292.0
+BOR-0327,Charmaine Cruz,Ilocos Region,3,Parent,Customer Service,Western Union,24,0.805,15751.0
+BOR-0328,Ana Del Rosario,Western Visayas,2,Spouse,Marketing/Admin,Al Ansari Exchange,56,0.92,22333.0
+BOR-0329,Noel Flores,Central Visayas,2,Sibling,Aviation,Cebuana Lhuillier,39,0.747,10508.0
+BOR-0330,Eduardo Salazar,CALABARZON,2,Spouse,Hospitality,LBC Express,11,0.804,16973.0
+BOR-0331,Ramon Ocampo,CALABARZON,2,Parent,Healthcare,Al Ansari Exchange,55,0.798,10455.0
+BOR-0332,Renato Garcia,Bicol Region,6,Parent,Healthcare,Cebuana Lhuillier,48,0.803,15168.0
+BOR-0333,Luzviminda Ramos,Bicol Region,3,Parent,Domestic Work,LBC Express,20,0.823,20732.0
+BOR-0334,Roberto Garcia,Eastern Visayas,6,Child,Healthcare,Cebuana Lhuillier,34,0.511,23011.0
+BOR-0335,Precious Del Rosario,Central Luzon,4,Child,Aviation,Western Union,25,0.612,18498.0
+BOR-0336,Carmen Villanueva,Eastern Visayas,4,Parent,Aviation,Western Union,34,0.785,15534.0
+BOR-0337,Jose Ocampo,Cagayan Valley,4,Sibling,Aviation,Al Ansari Exchange,58,0.786,19177.0
+BOR-0338,Renato Mendoza,Bicol Region,6,Sibling,Healthcare,Cebuana Lhuillier,54,0.555,25749.0
+BOR-0339,Cristina Domingo,Ilocos Region,2,Parent,Hospitality,Al Ansari Exchange,16,0.764,23897.0
+BOR-0340,Jomar Pascual,Cagayan Valley,2,Parent,Marketing/Admin,Cebuana Lhuillier,58,0.646,4000.0
+BOR-0341,Jomar Villanueva,Davao Region,4,Spouse,Construction,Cebuana Lhuillier,28,0.579,13009.0
+BOR-0342,Cristina Garcia,Ilocos Region,3,Sibling,Customer Service,Cebuana Lhuillier,43,0.912,18955.0
+BOR-0343,Vilma Bautista,Davao Region,4,Parent,Marketing/Admin,Al Ansari Exchange,46,0.691,17407.0
+BOR-0344,Vilma Domingo,CALABARZON,5,Parent,Hospitality,Al Ansari Exchange,31,0.579,20420.0
+BOR-0345,Rosa Gonzales,Cagayan Valley,4,Spouse,Hospitality,Western Union,29,0.908,19605.0
+BOR-0346,Renato Castillo,Ilocos Region,3,Sibling,Hospitality,LBC Express,29,0.513,16171.0
+BOR-0347,Grace Domingo,Cagayan Valley,3,Parent,Healthcare,GCash Transfer,52,0.809,19291.0
+BOR-0348,Roberto Cruz,Cagayan Valley,5,Child,Hospitality,Western Union,25,0.83,16527.0
+BOR-0349,Antonio Del Rosario,Central Visayas,3,Spouse,Aviation,GCash Transfer,19,0.533,28626.0
+BOR-0350,Ferdinand Ocampo,Central Visayas,4,Sibling,Retail,Al Ansari Exchange,24,0.967,13608.0
+BOR-0351,Reynaldo Cruz,CALABARZON,4,Spouse,Marketing/Admin,Western Union,14,0.778,17623.0
+BOR-0352,Carmen Villanueva,Western Visayas,5,Spouse,Aviation,Al Ansari Exchange,25,0.938,21965.0
+BOR-0353,Jose Flores,Ilocos Region,5,Sibling,Marketing/Admin,Cebuana Lhuillier,10,0.551,27362.0
+BOR-0354,Arnel Rivera,Central Luzon,4,Sibling,Healthcare,Al Ansari Exchange,9,0.642,21058.0
+BOR-0355,Vilma Torres,Cagayan Valley,3,Spouse,Construction,Al Ansari Exchange,44,0.784,23753.0
+BOR-0356,Jose Navarro,Cagayan Valley,3,Parent,Aviation,Cebuana Lhuillier,8,0.796,29201.0
+BOR-0357,Angelo Gonzales,Central Visayas,4,Child,Healthcare,LBC Express,35,0.856,22903.0
+BOR-0358,Ana Del Rosario,Eastern Visayas,3,Sibling,Hospitality,Al Ansari Exchange,47,0.586,16736.0
+BOR-0359,Danilo Rivera,Western Visayas,5,Parent,Customer Service,Al Ansari Exchange,44,0.939,16026.0
+BOR-0360,Ana Ramos,Northern Mindanao,3,Parent,Aviation,LBC Express,28,0.677,18935.0
+BOR-0361,Renato Flores,Eastern Visayas,5,Child,Marketing/Admin,Western Union,14,0.656,23125.0
+BOR-0362,Eduardo Bautista,Eastern Visayas,5,Child,Marketing/Admin,Al Ansari Exchange,56,0.988,19386.0
+BOR-0363,Jomar Garcia,Ilocos Region,6,Sibling,Hospitality,LBC Express,50,0.658,19412.0
+BOR-0364,Danilo Domingo,Eastern Visayas,2,Parent,Aviation,Al Ansari Exchange,38,0.778,12936.0
+BOR-0365,Eduardo Villanueva,Central Visayas,5,Spouse,Aviation,LBC Express,8,0.522,14024.0
+BOR-0366,Pedro Torres,CALABARZON,2,Sibling,Customer Service,Western Union,5,0.803,30861.0
+BOR-0367,Noel Ocampo,Central Luzon,3,Sibling,Aviation,Al Ansari Exchange,21,0.665,19473.0
+BOR-0368,Eduardo Villanueva,Bicol Region,2,Sibling,Aviation,Al Ansari Exchange,12,0.174,15354.0
+BOR-0369,Ramon Gonzales,Western Visayas,2,Spouse,Domestic Work,Al Ansari Exchange,52,0.453,23928.0
+BOR-0370,Grace Garcia,Northern Mindanao,2,Spouse,Hospitality,Al Ansari Exchange,15,0.673,19691.0
+BOR-0371,Roberto Pascual,Bicol Region,2,Child,Domestic Work,Western Union,19,0.605,19322.0
+BOR-0372,Noel Aquino,Davao Region,6,Spouse,Healthcare,GCash Transfer,58,0.836,22323.0
+BOR-0373,Eduardo Pascual,Central Luzon,2,Sibling,Hospitality,GCash Transfer,49,0.366,16088.0
+BOR-0374,Elena Garcia,Bicol Region,3,Parent,Hospitality,Western Union,16,0.909,16982.0
+BOR-0375,Luzviminda Aquino,Eastern Visayas,5,Child,Customer Service,LBC Express,25,0.759,9704.0
+BOR-0376,Eduardo Bautista,Western Visayas,6,Sibling,Retail,LBC Express,32,0.588,17472.0
+BOR-0377,Reynaldo Flores,Northern Mindanao,6,Parent,Retail,GCash Transfer,41,0.817,19776.0
+BOR-0378,Vilma Gonzales,Northern Mindanao,2,Spouse,Customer Service,Al Ansari Exchange,56,0.854,29103.0
+BOR-0379,Renato Aquino,Bicol Region,6,Parent,Retail,Western Union,52,0.691,18516.0
+BOR-0380,Roberto Bautista,Ilocos Region,5,Parent,Customer Service,Western Union,58,0.899,4000.0
+BOR-0381,Angelo Domingo,Western Visayas,2,Parent,Hospitality,Al Ansari Exchange,6,0.645,17436.0
+BOR-0382,Angelo Reyes,Cagayan Valley,4,Parent,Aviation,Western Union,17,0.636,39603.0
+BOR-0383,Antonio Castillo,Cagayan Valley,6,Sibling,Domestic Work,GCash Transfer,35,0.933,20878.0
+BOR-0384,Cristina Salazar,Ilocos Region,3,Parent,Healthcare,GCash Transfer,6,0.902,17075.0
+BOR-0385,Melody Mendoza,Western Visayas,2,Spouse,Aviation,Al Ansari Exchange,23,0.946,24779.0
+BOR-0386,Josephine Navarro,Central Visayas,6,Parent,Customer Service,Western Union,12,0.52,13548.0
+BOR-0387,Jose Castillo,Western Visayas,6,Parent,Hospitality,Western Union,56,0.838,9877.0
+BOR-0388,Luzviminda Pascual,Eastern Visayas,6,Spouse,Healthcare,LBC Express,7,0.826,20683.0
+BOR-0389,Charmaine Del Rosario,Eastern Visayas,6,Spouse,Hospitality,LBC Express,12,0.623,18549.0
+BOR-0390,Eduardo Del Rosario,Central Visayas,6,Child,Construction,Al Ansari Exchange,14,0.656,6767.0
+BOR-0391,Danilo Ocampo,Northern Mindanao,4,Spouse,Hospitality,GCash Transfer,12,0.53,11105.0
+BOR-0392,Elena Gonzales,Central Visayas,2,Sibling,Customer Service,Bank Wire,35,0.735,18062.0
+BOR-0393,Cristina Ocampo,Bicol Region,5,Spouse,Retail,Cebuana Lhuillier,24,0.79,15551.0
+BOR-0394,Vilma Salazar,CALABARZON,3,Spouse,Marketing/Admin,Cebuana Lhuillier,55,0.748,20369.0
+BOR-0395,Cristina Ocampo,Northern Mindanao,4,Sibling,Customer Service,LBC Express,18,0.75,10712.0
+BOR-0396,Melody Ocampo,Eastern Visayas,5,Sibling,Retail,Western Union,34,0.58,22285.0
+BOR-0397,Marites Domingo,Western Visayas,6,Spouse,Retail,Al Ansari Exchange,40,0.651,10897.0
+BOR-0398,Roberto Ocampo,Central Visayas,3,Spouse,Hospitality,LBC Express,39,0.699,27856.0
+BOR-0399,Juan Flores,Ilocos Region,3,Spouse,Hospitality,Al Ansari Exchange,48,0.675,7705.0
+BOR-0400,Precious Gonzales,Bicol Region,5,Parent,Retail,GCash Transfer,15,0.751,11445.0
+BOR-0401,Carmen Bautista,Cagayan Valley,2,Parent,Hospitality,Western Union,32,0.877,20504.0
+BOR-0402,Jomar Bautista,Northern Mindanao,4,Spouse,Hospitality,Western Union,48,0.641,27985.0
+BOR-0403,Jose Villanueva,Bicol Region,5,Spouse,Healthcare,Western Union,52,0.915,25857.0
+BOR-0404,Danilo Ocampo,Cagayan Valley,4,Parent,Marketing/Admin,Bank Wire,38,0.924,21377.0
+BOR-0405,Carmen Ocampo,Central Luzon,3,Sibling,Domestic Work,Al Ansari Exchange,40,0.563,16295.0
+BOR-0406,Grace Santos,CALABARZON,6,Child,Customer Service,Al Ansari Exchange,52,0.477,11842.0
+BOR-0407,Maria Flores,Central Luzon,3,Parent,Domestic Work,Al Ansari Exchange,38,0.8,13553.0
+BOR-0408,Maria Torres,Central Visayas,5,Spouse,Healthcare,Cebuana Lhuillier,57,0.733,13947.0
+BOR-0409,Danilo Santos,Cagayan Valley,4,Spouse,Construction,Bank Wire,11,0.849,10328.0
+BOR-0410,Cristina Aquino,Western Visayas,2,Spouse,Hospitality,Al Ansari Exchange,23,0.809,20410.0
+BOR-0411,Danilo Aquino,Central Visayas,4,Sibling,Aviation,GCash Transfer,10,0.858,12950.0
+BOR-0412,Charmaine Reyes,Ilocos Region,2,Sibling,Healthcare,Al Ansari Exchange,9,0.73,25893.0
+BOR-0413,Pedro Torres,Ilocos Region,6,Sibling,Domestic Work,Cebuana Lhuillier,30,0.814,9170.0
+BOR-0414,Precious Domingo,Central Visayas,5,Sibling,Marketing/Admin,Al Ansari Exchange,16,0.561,19778.0
+BOR-0415,Arnel Castillo,Western Visayas,3,Sibling,Retail,LBC Express,26,0.705,15068.0
+BOR-0416,Marites Ramos,Davao Region,4,Sibling,Domestic Work,Cebuana Lhuillier,28,0.719,23796.0
+BOR-0417,Jose Villanueva,Cagayan Valley,5,Spouse,Retail,LBC Express,38,0.774,19942.0
+BOR-0418,Roberto Ocampo,Central Visayas,3,Spouse,Aviation,Al Ansari Exchange,56,0.433,29227.0
+BOR-0419,Reynaldo Navarro,Ilocos Region,3,Spouse,Construction,GCash Transfer,51,0.523,13466.0
+BOR-0420,Ramon Rivera,CALABARZON,4,Parent,Customer Service,Bank Wire,25,0.705,18337.0
+BOR-0421,Ana Rivera,Cagayan Valley,3,Spouse,Aviation,Western Union,22,0.689,13930.0
+BOR-0422,Reynaldo Ocampo,Davao Region,5,Sibling,Retail,Cebuana Lhuillier,47,0.664,15518.0
+BOR-0423,Eduardo Torres,Northern Mindanao,2,Parent,Domestic Work,Cebuana Lhuillier,10,0.702,14785.0
+BOR-0424,Reynaldo Bautista,CALABARZON,6,Parent,Healthcare,Al Ansari Exchange,34,0.572,17738.0
+BOR-0425,Antonio Torres,Central Luzon,3,Spouse,Healthcare,GCash Transfer,27,0.746,13919.0
+BOR-0426,Pedro Torres,Central Visayas,4,Spouse,Marketing/Admin,Western Union,14,0.861,9519.0
+BOR-0427,Cristina Aquino,Eastern Visayas,2,Spouse,Retail,Cebuana Lhuillier,38,0.786,4000.0
+BOR-0428,Josephine Bautista,Eastern Visayas,3,Sibling,Construction,Al Ansari Exchange,21,0.486,11662.0
+BOR-0429,Carmen Rivera,Western Visayas,5,Parent,Domestic Work,Western Union,14,0.935,19588.0
+BOR-0430,Antonio Cruz,Northern Mindanao,3,Child,Retail,LBC Express,40,0.93,8409.0
+BOR-0431,Ferdinand Santos,Western Visayas,2,Spouse,Retail,LBC Express,13,0.878,9791.0
+BOR-0432,Grace Domingo,Northern Mindanao,4,Parent,Customer Service,GCash Transfer,41,0.847,28745.0
+BOR-0433,Elena Gonzales,Eastern Visayas,2,Parent,Construction,Bank Wire,13,0.839,14181.0
+BOR-0434,Luzviminda Flores,Central Visayas,3,Sibling,Customer Service,Al Ansari Exchange,28,0.51,19926.0
+BOR-0435,Eduardo Castillo,Central Luzon,4,Sibling,Domestic Work,Al Ansari Exchange,49,0.856,19669.0
+BOR-0436,Ramon Ocampo,Central Visayas,4,Spouse,Marketing/Admin,Western Union,16,0.836,21975.0
+BOR-0437,Arnel Bautista,CALABARZON,5,Sibling,Healthcare,Western Union,46,0.873,11526.0
+BOR-0438,Melody Villanueva,Cagayan Valley,5,Spouse,Healthcare,LBC Express,44,0.604,21598.0
+BOR-0439,Renato Flores,Western Visayas,6,Sibling,Domestic Work,GCash Transfer,54,0.801,7462.0
+BOR-0440,Josephine Aquino,Bicol Region,2,Spouse,Retail,Cebuana Lhuillier,13,0.628,32678.0
+BOR-0441,Grace Ocampo,Cagayan Valley,3,Spouse,Customer Service,Al Ansari Exchange,44,0.902,8431.0
+BOR-0442,Roberto Del Rosario,Bicol Region,2,Sibling,Domestic Work,Western Union,56,0.328,10542.0
+BOR-0443,Antonio Pascual,Central Visayas,2,Spouse,Marketing/Admin,LBC Express,46,0.733,11756.0
+BOR-0444,Eduardo Bautista,Central Luzon,3,Parent,Domestic Work,Western Union,14,0.918,8118.0
+BOR-0445,Melody Santos,CALABARZON,4,Parent,Healthcare,Al Ansari Exchange,50,0.602,33950.0
+BOR-0446,Eduardo Ramos,Davao Region,6,Spouse,Hospitality,Western Union,10,0.922,32535.0
+BOR-0447,Eduardo Pascual,Bicol Region,5,Child,Marketing/Admin,Western Union,36,0.759,15146.0
+BOR-0448,Precious Del Rosario,Cagayan Valley,5,Sibling,Healthcare,Al Ansari Exchange,31,0.767,13101.0
+BOR-0449,Noel Gonzales,CALABARZON,5,Sibling,Marketing/Admin,Cebuana Lhuillier,33,0.879,4578.0
+BOR-0450,Charmaine Ramos,Ilocos Region,2,Spouse,Construction,Western Union,33,0.362,16535.0
+BOR-0451,Carmen Ocampo,Cagayan Valley,6,Parent,Hospitality,LBC Express,5,0.775,16102.0
+BOR-0452,Cristina Mendoza,Cagayan Valley,6,Spouse,Construction,LBC Express,32,0.709,14092.0
+BOR-0453,Juan Ocampo,Central Luzon,2,Spouse,Retail,GCash Transfer,56,0.868,19328.0
+BOR-0454,Renato Gonzales,Western Visayas,4,Spouse,Domestic Work,Al Ansari Exchange,28,0.544,18334.0
+BOR-0455,Aiza Bautista,CALABARZON,6,Sibling,Aviation,Al Ansari Exchange,19,0.621,22929.0
+BOR-0456,Jose Garcia,CALABARZON,4,Sibling,Retail,Western Union,59,0.675,16103.0
+BOR-0457,Noel Mendoza,Central Visayas,6,Sibling,Domestic Work,Western Union,9,0.575,10251.0
+BOR-0458,Reynaldo Villanueva,Davao Region,6,Parent,Customer Service,Western Union,31,0.696,21995.0
+BOR-0459,Luzviminda Aquino,Eastern Visayas,4,Parent,Marketing/Admin,Cebuana Lhuillier,32,0.708,18075.0
+BOR-0460,Melody Ramos,Central Visayas,2,Parent,Domestic Work,Al Ansari Exchange,30,0.766,20997.0
+BOR-0461,Danilo Rivera,Northern Mindanao,3,Parent,Healthcare,Al Ansari Exchange,55,0.681,29563.0
+BOR-0462,Angelo Navarro,Central Visayas,3,Parent,Domestic Work,Western Union,27,0.587,8522.0
+BOR-0463,Josephine Domingo,Northern Mindanao,4,Spouse,Aviation,Cebuana Lhuillier,58,0.62,10804.0
+BOR-0464,Luzviminda Aquino,Central Luzon,4,Spouse,Healthcare,GCash Transfer,7,0.539,17507.0
+BOR-0465,Ramon Aquino,Western Visayas,4,Sibling,Marketing/Admin,Cebuana Lhuillier,45,0.582,11662.0
+BOR-0466,Ramon Aquino,Cagayan Valley,2,Parent,Retail,LBC Express,37,0.752,22532.0
+BOR-0467,Reynaldo Ramos,Central Visayas,3,Sibling,Retail,Cebuana Lhuillier,17,0.718,20108.0
+BOR-0468,Marites Torres,CALABARZON,5,Spouse,Construction,Cebuana Lhuillier,16,0.744,24595.0
+BOR-0469,Jomar Castillo,Central Visayas,2,Parent,Marketing/Admin,Al Ansari Exchange,44,0.947,20379.0
+BOR-0470,Roberto Santos,Cagayan Valley,3,Spouse,Hospitality,LBC Express,39,0.693,19252.0
+BOR-0471,Ana Santos,Northern Mindanao,6,Spouse,Construction,Cebuana Lhuillier,38,0.687,25198.0
+BOR-0472,Noel Domingo,Eastern Visayas,2,Spouse,Domestic Work,Western Union,6,0.565,18737.0
+BOR-0473,Juan Santos,Central Luzon,4,Spouse,Domestic Work,Cebuana Lhuillier,37,0.986,16568.0
+BOR-0474,Reynaldo Mendoza,Central Luzon,3,Sibling,Domestic Work,LBC Express,58,0.923,24194.0
+BOR-0475,Ramon Aquino,Davao Region,2,Spouse,Healthcare,LBC Express,4,0.699,24298.0
+BOR-0476,Antonio Bautista,Northern Mindanao,4,Parent,Healthcare,Al Ansari Exchange,30,0.773,21026.0
+BOR-0477,Angelo Domingo,Eastern Visayas,4,Parent,Hospitality,Cebuana Lhuillier,31,0.798,12973.0
+BOR-0478,Reynaldo Bautista,Western Visayas,2,Parent,Retail,GCash Transfer,54,0.565,22218.0
+BOR-0479,Josephine Domingo,Davao Region,2,Parent,Construction,Al Ansari Exchange,19,0.897,25422.0
+BOR-0480,Melody Pascual,Central Visayas,2,Spouse,Retail,Western Union,30,0.487,17696.0
+BOR-0481,Ana Ocampo,Ilocos Region,5,Sibling,Retail,Al Ansari Exchange,44,0.734,25847.0
+BOR-0482,Carmen Bautista,Eastern Visayas,6,Sibling,Customer Service,Al Ansari Exchange,7,0.766,6180.0
+BOR-0483,Pedro Torres,Ilocos Region,2,Child,Retail,Bank Wire,48,0.554,17667.0
+BOR-0484,Josephine Flores,Northern Mindanao,3,Parent,Customer Service,LBC Express,50,0.571,17759.0
+BOR-0485,Marites Ocampo,Central Luzon,3,Spouse,Retail,Western Union,44,0.897,13638.0
+BOR-0486,Rosa Salazar,Ilocos Region,3,Sibling,Customer Service,Al Ansari Exchange,40,0.838,32303.0
+BOR-0487,Danilo Ocampo,Bicol Region,3,Spouse,Retail,Bank Wire,45,0.941,17603.0
+BOR-0488,Charmaine Navarro,CALABARZON,2,Spouse,Construction,Al Ansari Exchange,47,0.423,15554.0
+BOR-0489,Renato Bautista,Northern Mindanao,4,Spouse,Healthcare,Cebuana Lhuillier,54,0.594,23603.0
+BOR-0490,Eduardo Salazar,Davao Region,3,Sibling,Aviation,Western Union,27,0.748,6881.0
+BOR-0491,Charmaine Ocampo,Cagayan Valley,3,Parent,Construction,Al Ansari Exchange,29,0.769,13441.0
+BOR-0492,Vilma Ramos,Eastern Visayas,3,Sibling,Retail,Cebuana Lhuillier,39,0.888,23899.0
+BOR-0493,Luzviminda Castillo,Northern Mindanao,6,Sibling,Healthcare,Al Ansari Exchange,14,0.716,18494.0
+BOR-0494,Reynaldo Cruz,Davao Region,5,Spouse,Domestic Work,Cebuana Lhuillier,51,0.415,11724.0
+BOR-0495,Josephine Navarro,Ilocos Region,4,Sibling,Retail,Al Ansari Exchange,47,0.576,25857.0
+BOR-0496,Josephine Garcia,Central Luzon,3,Parent,Customer Service,Cebuana Lhuillier,39,0.782,26042.0
+BOR-0497,Jose Mendoza,Central Visayas,6,Parent,Retail,Cebuana Lhuillier,20,0.263,21102.0
+BOR-0498,Jomar Mendoza,Bicol Region,6,Spouse,Construction,Cebuana Lhuillier,23,0.812,15269.0
+BOR-0499,Renato Aquino,Cagayan Valley,2,Sibling,Marketing/Admin,Al Ansari Exchange,28,0.699,16563.0
+BOR-0500,Roberto Reyes,Central Luzon,6,Spouse,Retail,Cebuana Lhuillier,41,0.498,13175.0
